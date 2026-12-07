@@ -1,0 +1,12 @@
+{
+ "duration_s": 66.624,
+ "flash": [172, 176],
+ "fps": 30,
+ "note": "1 hook listing ship at dock golden, 2 Chicago boarding picnic families, 3 top-heavy secret list, 4 lifeboats piled upper decks + inspectors, 5 morning listing rain, 6 roll onto side golden, 7 rescuers dock boats, 8 bookcase analogy golden, 9 memorial toll + inquiry, 10 callback capsized ship lifeboats golden",
+ "shots": [
+  {"id":1,"a":0,"b":172},{"id":2,"a":172,"b":420},{"id":3,"a":420,"b":594},
+  {"id":4,"a":594,"b":890},{"id":5,"a":890,"b":1042},{"id":6,"a":1042,"b":1174},
+  {"id":7,"a":1174,"b":1383},{"id":8,"a":1383,"b":1564},{"id":9,"a":1564,"b":1809},
+  {"id":10,"a":1809,"b":1999}
+ ]
+}

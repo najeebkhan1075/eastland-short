@@ -1,0 +1,133 @@
+{
+ "full_duration": 66.624208,
+ "sentence_sum_raw": 69.309626,
+ "scale": 0.9612547613516195,
+ "sentences": [
+  {
+   "sentence": "This ship capsized before it ever left the dock.",
+   "start": 0.0,
+   "end": 2.437,
+   "duration": 2.437,
+   "words": 9
+  },
+  {
+   "sentence": "More than twenty-five hundred people were aboard for a company picnic.",
+   "start": 2.437,
+   "end": 5.729,
+   "duration": 3.292,
+   "words": 11
+  },
+  {
+   "sentence": "On the twenty-fourth of July, nineteen fifteen, Western Electric workers and their families crowded onto the Eastland in Chicago, sailing across Lake Michigan to Michigan City.",
+   "start": 5.729,
+   "end": 14.004,
+   "duration": 8.276,
+   "words": 26
+  },
+  {
+   "sentence": "But the Eastland had a dangerous secret.",
+   "start": 14.004,
+   "end": 16.299,
+   "duration": 2.295,
+   "words": 7
+  },
+  {
+   "sentence": "She was top-heavy, with no deep keel, and she had listed badly before.",
+   "start": 16.299,
+   "end": 19.818,
+   "duration": 3.519,
+   "words": 13
+  },
+  {
+   "sentence": "After the Titanic, new rules demanded far more lifeboats.",
+   "start": 19.818,
+   "end": 22.968,
+   "duration": 3.149,
+   "words": 9
+  },
+  {
+   "sentence": "So extra boats and rafts were piled onto her upper decks, making her even more top-heavy.",
+   "start": 22.968,
+   "end": 27.427,
+   "duration": 4.459,
+   "words": 16
+  },
+  {
+   "sentence": "Nobody tested whether she was still stable.",
+   "start": 27.427,
+   "end": 29.665,
+   "duration": 2.238,
+   "words": 7
+  },
+  {
+   "sentence": "That morning, as passengers moved and rain drove many below, she listed, recovered, then listed again.",
+   "start": 29.665,
+   "end": 34.722,
+   "duration": 5.057,
+   "words": 16
+  },
+  {
+   "sentence": "At about seven twenty-eight, still tied to the wharf, she rolled onto her side in the Chicago River.",
+   "start": 34.722,
+   "end": 39.124,
+   "duration": 4.402,
+   "words": 18
+  },
+  {
+   "sentence": "Luckily, rescuers were only steps away on the dock.",
+   "start": 39.124,
+   "end": 42.046,
+   "duration": 2.921,
+   "words": 9
+  },
+  {
+   "sentence": "Unluckily, hundreds were trapped below decks, where help could not reach them in time.",
+   "start": 42.046,
+   "end": 46.106,
+   "duration": 4.061,
+   "words": 14
+  },
+  {
+   "sentence": "It was like loading every book onto the top shelf of a narrow bookcase.",
+   "start": 46.106,
+   "end": 49.739,
+   "duration": 3.633,
+   "words": 14
+  },
+  {
+   "sentence": "The higher the weight, the easier the whole thing tips.",
+   "start": 49.739,
+   "end": 52.148,
+   "duration": 2.409,
+   "words": 10
+  },
+  {
+   "sentence": "Eight hundred and forty-four people died, the worst shipwreck loss in Great Lakes history.",
+   "start": 52.148,
+   "end": 56.322,
+   "duration": 4.174,
+   "words": 14
+  },
+  {
+   "sentence": "Investigations dragged on for years, and responsibility was never settled in court.",
+   "start": 56.322,
+   "end": 60.297,
+   "duration": 3.975,
+   "words": 12
+  },
+  {
+   "sentence": "The lifeboats were meant to save them.",
+   "start": 60.297,
+   "end": 62.307,
+   "duration": 2.01,
+   "words": 7
+  },
+  {
+   "sentence": "On the Eastland, safety added in the wrong place helped sink the ship before the picnic began.",
+   "start": 62.307,
+   "end": 66.624,
+   "duration": 4.317,
+   "words": 17
+  }
+ ]
+}
